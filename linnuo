@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linnuo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+        }
+        header {
+            background: #2563eb;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        h1 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+        .desc {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px #e2e8f0;
+margin-bottom: 25px;
+        }
+        h2 {
+            color: #2563eb;
+            margin-bottom: 15px;
+            border-left: 4px solid #2563eb;
+            padding-left: 10px;
+        }
+        p {
+            line-height: 1.8;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+        .link-group a {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            margin: 8px 6px;
+        }
+        .link-group a:hover {
+            background: #1d4ed8;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+        .gallery img {
+            display: block;
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+        }
+        .gallery .cap {
+            margin-top: 12px;
+font-size: 13px;
+            color: #888;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>展示主页</h1>
+        <p class="desc">凛诺</p >
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>关于我</h2>
+            <p>邮箱地址</p >
+            <p>u5201314@agent.qq.com</p >
+        </div>
+
+        <div class="card">
+            <h2>WeChat</h2>
+            <p>LINNU0</p >
+        </div>
+
+        <!-- ===== 来自「PDF Gallery_奶娃.pdf」的内容 ===== -->
+        <div class="card">
+            <h2>奶娃</h2>
+            <div class="gallery">
+                < img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UgDwb48j6oGGLmxrUbLcQoTynje" alt="黄色奶娃坐在金色王座上的插画">
+                <p class="cap">奶娃 · 金色王座</p >
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Jump</h2>
+            <div class="link-group">
+                <a href=" ">My Email</a >
+                <a href="#">WeChat</a >
+                <a href="#">凛诺</a >
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        ©  凛诺个人网站 | 测试版
+    </footer>
+</body>
+</html>
