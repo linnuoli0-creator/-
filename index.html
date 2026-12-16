@@ -39,7 +39,7 @@
             padding: 30px;
             border-radius: 12px;
             box-shadow: 0 2px 12px #e2e8f0;
-margin-bottom: 25px;
+            margin-bottom: 25px;
         }
         h2 {
             color: #2563eb;
@@ -78,14 +78,14 @@ margin-bottom: 25px;
         }
         .gallery .cap {
             margin-top: 12px;
-font-size: 13px;
+            font-size: 13px;
             color: #888;
             text-align: center;
         }
     </style>
 </head>
 <body>
-    <header>
+    <header id="top">
         <h1>展示主页</h1>
         <p class="desc">凛诺</p >
     </header>
@@ -94,11 +94,11 @@ font-size: 13px;
         <div class="card">
             <h2>关于我</h2>
             <p>邮箱地址</p >
-            <p>u5201314@agent.qq.com</p >
+            <p><a href="mailto:u5201314@agent.qq.com">u5201314@agent.qq.com</a></p>
         </div>
 
         <div class="card">
-            <h2>WeChat</h2>
+            <h2 id="wechat">WeChat</h2>
             <p>LINNU0</p >
         </div>
 
@@ -106,7 +106,7 @@ font-size: 13px;
         <div class="card">
             <h2>奶娃</h2>
             <div class="gallery">
-                < img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UgDwb48j6oGGLmxrUbLcQoTynje" alt="黄色奶娃坐在金色王座上的插画">
+                <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UgDwb48j6oGGLmxrUbLcQoTynje" alt="黄色奶娃坐在金色王座上的插画">
                 <p class="cap">奶娃 · 金色王座</p >
             </div>
         </div>
@@ -114,9 +114,9 @@ font-size: 13px;
         <div class="card">
             <h2>Jump</h2>
             <div class="link-group">
-                <a href=" ">My Email</a >
-                <a href="#">WeChat</a >
-                <a href="#">凛诺</a >
+                <a href="mailto:u5201314@agent.qq.com">My Email</a>
+                <a href="#wechat">WeChat</a>
+                <a href="#top">凛诺</a>
             </div>
         </div>
     </div>
